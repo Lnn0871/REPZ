@@ -1,0 +1,6 @@
+{
+  "name": "PinkPulse Fitness",
+  "description": "專為現代女性打造的美式健身訓練、身體數據追蹤與飲食熱量管理應用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #FF7043;
+  --color-pink-tint: #FFD9DF;
+  --color-pink-soft: #FFECEE;
+  --color-success: #006D31;
+
+  --color-dark-primary: #FFB1C2;
+  --color-dark-on-primary: #66002B;
+  --color-dark-primary-container: #C2185B;
+  --color-dark-on-primary-container: #FFD9DF;
+  --color-dark-secondary: #FFB59F;
+  --color-dark-on-secondary: #5E1600;
+  --color-dark-secondary-container: #9E2B00;
+  --color-dark-on-secondary-container: #FFB9A5;
+  --color-dark-tertiary: #7BDB8E;
+  --color-dark-on-tertiary: #003916;
+  --color-dark-tertiary-container: #007535;
+  --color-dark-on-tertiary-container: #97F8A9;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-surface: #141314;
+  --color-dark-surface-container-lowest: #0E0E0F;
+  --color-dark-surface-container-low: #1C1B1C;
+  --color-dark-surface-container: #201F20;
+  --color-dark-surface-container-high: #2A2A2B;
+  --color-dark-surface-variant: #594045;
+  --color-dark-on-surface: #E5E1E2;
+  --color-dark-on-surface-variant: #E1BEC4;
+  --color-dark-outline: #A8898E;
+  --color-dark-outline-variant: #594045;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-headline: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-title: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  --font-body: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  --font-label: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 28px;
+  --spacing-page-margin: 20px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #141314;
+    color: #E5E1E2;
+    font-family: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #141314;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2A2A2B;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #594045;
+  }
+}

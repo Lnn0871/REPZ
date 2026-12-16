@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="zh-Hant" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新增飲食與更新體重 — PinkPulse Fitness</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="06e79d39e8b59249===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF7043',
+        'pink-tint': '#FFD9DF',
+        'pink-soft': '#FFECEE',
+        'success': '#006D31',
+        'light-primary': '#9B0044',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2185B',
+        'light-on-primary-container': '#FFD9DF',
+        'light-secondary': '#AC3509',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6F42',
+        'light-on-secondary-container': '#631800',
+        'light-tertiary': '#005A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007535',
+        'light-on-tertiary-container': '#97F8A9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FCF8F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F4',
+        'light-surface-container': '#F1EDEE',
+        'light-surface-container-high': '#EBE7E8',
+        'light-surface-variant': '#FED9DF',
+        'light-on-surface': '#1C1B1C',
+        'light-on-surface-variant': '#594045',
+        'light-outline': '#8D6F75',
+        'light-outline-variant': '#E1BEC4',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#66002B',
+        'dark-primary-container': '#C2185B',
+        'dark-on-primary-container': '#FFD9DF',
+        'dark-secondary': '#FFB59F',
+        'dark-on-secondary': '#5E1600',
+        'dark-secondary-container': '#9E2B00',
+        'dark-on-secondary-container': '#FFB9A5',
+        'dark-tertiary': '#7BDB8E',
+        'dark-on-tertiary': '#003916',
+        'dark-tertiary-container': '#007535',
+        'dark-on-tertiary-container': '#97F8A9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#141314',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-variant': '#594045',
+        'dark-on-surface': '#E5E1E2',
+        'dark-on-surface-variant': '#E1BEC4',
+        'dark-outline': '#A8898E',
+        'dark-outline-variant': '#594045',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'progress-fill': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '50ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-dark-surface flex flex-col pb-10">
+    <!-- Contextual Task Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between gap-3">
+      <a href="../diet-tracker/DietTracker.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="返回" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-low text-dark-on-surface hover:bg-dark-surface-variant hover:text-dark-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">快速紀錄</h1>
+      <div class="w-10"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+      <!-- Mode Switch Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="紀錄類型" class="grid grid-cols-2 gap-1 p-1 rounded-full bg-dark-surface-container-low">
+          <button role="tab" id="tab-diet" aria-selected="true" aria-controls="panel-diet" tabindex="0" class="log-tab py-2.5 px-4 rounded-full bg-dark-surface-container-high text-dark-primary shadow-sm transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">新增飲食</span>
+          </button>
+          <button role="tab" id="tab-weight" aria-selected="false" aria-controls="panel-weight" tabindex="-1" class="log-tab py-2.5 px-4 rounded-full text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">更新體重</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Panel 1: Add Diet -->
+      <section id="panel-diet" role="tabpanel" aria-labelledby="tab-diet" class="flex flex-col gap-gutter-md">
+        <!-- Meal Type Chips -->
+        <article class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col gap-3">
+          <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">選擇餐別</span>
+          <div class="grid grid-cols-4 gap-2">
+            <button type="button" aria-pressed="false" class="meal-chip py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md">早餐</button>
+            <button type="button" aria-pressed="false" class="meal-chip py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md">午餐</button>
+            <button type="button" aria-pressed="true" class="meal-chip py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md">晚餐</button>
+            <button type="button" aria-pressed="false" class="meal-chip py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md">點心</button>
+          </div>
+        </article>
+
+        <!-- Diet Form Card -->
+        <article class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="food-name" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">餐點名稱</label>
+            <input id="food-name" type="text" value="舒肥雞胸酪梨藜麥碗" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-body text-body-lg px-4 py-3 focus:ring-2 focus:ring-dark-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="food-kcal" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">熱量 (kcal)</label>
+              <input id="food-kcal" type="number" value="440" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="food-protein" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">蛋白質 (g)</label>
+              <input id="food-protein" type="number" value="36" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="food-carbs" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">碳水化合物 (g)</label>
+              <input id="food-carbs" type="number" value="38" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="food-fat" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">脂肪 (g)</label>
+              <input id="food-fat" type="number" value="14" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+          </div>
+        </article>
+
+        <!-- Quick Fill Coach Suggestions -->
+        <article class="bg-dark-surface-variant rounded-xl p-gutter-md flex flex-col gap-2.5">
+          <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">快速帶入美式健身餐點</span>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-food="希臘優格莓果燕麥" data-kcal="380" class="quick-food px-3 py-1.5 rounded-full bg-dark-surface-container-low text-dark-on-surface font-label text-label-md hover:bg-dark-primary hover:text-dark-on-primary transition-colors">希臘優格莓果</button>
+            <button type="button" data-food="無糖豆漿蛋白飲" data-kcal="180" class="quick-food px-3 py-1.5 rounded-full bg-dark-surface-container-low text-dark-on-surface font-label text-label-md hover:bg-dark-primary hover:text-dark-on-primary transition-colors">高蛋白飲</button>
+            <button type="button" data-food="香煎鮭魚沙拉碗" data-kcal="520" class="quick-food px-3 py-1.5 rounded-full bg-dark-surface-container-low text-dark-on-surface font-label text-label-md hover:bg-dark-primary hover:text-dark-on-primary transition-colors">香煎鮭魚沙拉</button>
+          </div>
+        </article>
+
+        <a href="../diet-tracker/DietTracker.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center py-3.5 rounded-full bg-dark-primary text-dark-on-primary shadow-sm hover:bg-dark-primary-container hover:text-dark-on-primary-container active:scale-95 transition-transform duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">儲存飲食紀錄</span>
+        </a>
+      </section>
+
+      <!-- Panel 2: Update Weight -->
+      <section id="panel-weight" role="tabpanel" aria-labelledby="tab-weight" class="hidden flex-col gap-gutter-md">
+        <article class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col items-center gap-4">
+          <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">今日測量體重</span>
+          <div class="flex items-center gap-4">
+            <button id="weight-minus" type="button" aria-label="減少 0.1 公斤" class="w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-variant hover:text-dark-primary flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">remove</span>
+            </button>
+            <p id="weight-display" class="font-mono text-display-lg-mobile text-dark-primary tabular-nums" data-design-text-token="display-lg-mobile">55.6 <span class="font-body text-title-md text-dark-on-surface-variant">kg</span></p>
+            <button id="weight-plus" type="button" aria-label="增加 0.1 公斤" class="w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-variant hover:text-dark-primary flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </button>
+          </div>
+          <span class="font-label text-label-md text-dark-tertiary tabular-nums" data-design-text-token="label-md">較昨日 -0.2 kg · 距離目標還差 2.6 kg</span>
+        </article>
+
+        <article class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="body-fat" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">體脂率 (%)</label>
+              <input id="body-fat" type="number" step="0.1" value="22.2" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="waist-cm" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">腰圍 (cm)</label>
+              <input id="waist-cm" type="number" step="0.5" value="66.5" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-mono text-mono-md px-4 py-3 tabular-nums focus:ring-2 focus:ring-dark-primary">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="body-note" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">今日狀態備註</label>
+            <input id="body-note" type="text" placeholder="例如：晨起空腹測量、昨晚睡得不錯" class="w-full rounded-md bg-dark-surface-container-high border-0 text-dark-on-surface font-body text-body-md px-4 py-3 focus:ring-2 focus:ring-dark-primary">
+          </div>
+        </article>
+
+        <a href="../body-goals/BodyGoals.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center py-3.5 rounded-full bg-dark-primary text-dark-on-primary shadow-sm hover:bg-dark-primary-container hover:text-dark-on-primary-container active:scale-95 transition-transform duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">儲存身體數據</span>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const tabDiet = document.getElementById('tab-diet');
+    const tabWeight = document.getElementById('tab-weight');
+    const panelDiet = document.getElementById('panel-diet');
+    const panelWeight = document.getElementById('panel-weight');
+
+    function activateTab(mode) {
+      const isDiet = mode === 'diet';
+      tabDiet.setAttribute('aria-selected', isDiet ? 'true' : 'false');
+      tabWeight.setAttribute('aria-selected', isDiet ? 'false' : 'true');
+      tabDiet.classList.toggle('bg-dark-surface-container-high', isDiet);
+      tabDiet.classList.toggle('text-dark-primary', isDiet);
+      tabDiet.classList.toggle('text-dark-on-surface-variant', !isDiet);
+      tabWeight.classList.toggle('bg-dark-surface-container-high', !isDiet);
+      tabWeight.classList.toggle('text-dark-primary', !isDiet);
+      tabWeight.classList.toggle('text-dark-on-surface-variant', isDiet);
+      panelDiet.classList.toggle('hidden', !isDiet);
+      panelDiet.classList.toggle('flex', isDiet);
+      panelWeight.classList.toggle('hidden', isDiet);
+      panelWeight.classList.toggle('flex', !isDiet);
+    }
+
+    tabDiet.addEventListener('click', () => activateTab('diet'));
+    tabWeight.addEventListener('click', () => activateTab('weight'));
+    if (window.location.hash === '#weight') activateTab('weight');
+
+    document.querySelectorAll('.meal-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.meal-chip').forEach((c) => {
+          const active = c === chip;
+          c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          c.classList.toggle('bg-dark-primary', active);
+          c.classList.toggle('text-dark-on-primary', active);
+          c.classList.toggle('bg-dark-surface-container-high', !active);
+          c.classList.toggle('text-dark-on-surface-variant', !active);
+        });
+      });
+    });
+
+    document.querySelectorAll('.quick-food').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.getElementById('food-name').value = btn.dataset.food;
+        document.getElementById('food-kcal').value = btn.dataset.kcal;
+      });
+    });
+
+    let weight = 55.6;
+    const weightDisplay = document.getElementById('weight-display');
+    document.getElementById('weight-minus').addEventListener('click', () => {
+      weight = Math.max(30, +(weight - 0.1).toFixed(1));
+      weightDisplay.innerHTML = `${weight.toFixed(1)} <span class="font-body text-title-md text-dark-on-surface-variant">kg</span>`;
+    });
+    document.getElementById('weight-plus').addEventListener('click', () => {
+      weight = +(weight + 0.1).toFixed(1);
+      weightDisplay.innerHTML = `${weight.toFixed(1)} <span class="font-body text-title-md text-dark-on-surface-variant">kg</span>`;
+    });
+  </script>
+
+
+</body></html>

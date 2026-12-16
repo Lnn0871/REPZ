@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="zh-Hant" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>飲食與熱量紀錄 — PinkPulse Fitness</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="06e79d39e8b59249===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF7043',
+        'pink-tint': '#FFD9DF',
+        'pink-soft': '#FFECEE',
+        'success': '#006D31',
+        'light-primary': '#9B0044',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2185B',
+        'light-on-primary-container': '#FFD9DF',
+        'light-secondary': '#AC3509',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6F42',
+        'light-on-secondary-container': '#631800',
+        'light-tertiary': '#005A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007535',
+        'light-on-tertiary-container': '#97F8A9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FCF8F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F4',
+        'light-surface-container': '#F1EDEE',
+        'light-surface-container-high': '#EBE7E8',
+        'light-surface-variant': '#FED9DF',
+        'light-on-surface': '#1C1B1C',
+        'light-on-surface-variant': '#594045',
+        'light-outline': '#8D6F75',
+        'light-outline-variant': '#E1BEC4',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#66002B',
+        'dark-primary-container': '#C2185B',
+        'dark-on-primary-container': '#FFD9DF',
+        'dark-secondary': '#FFB59F',
+        'dark-on-secondary': '#5E1600',
+        'dark-secondary-container': '#9E2B00',
+        'dark-on-secondary-container': '#FFB9A5',
+        'dark-tertiary': '#7BDB8E',
+        'dark-on-tertiary': '#003916',
+        'dark-tertiary-container': '#007535',
+        'dark-on-tertiary-container': '#97F8A9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#141314',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-variant': '#594045',
+        'dark-on-surface': '#E5E1E2',
+        'dark-on-surface-variant': '#E1BEC4',
+        'dark-outline': '#A8898E',
+        'dark-outline-variant': '#594045',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'progress-fill': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '50ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-dark-surface flex flex-col pb-24">
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between gap-3">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-headline text-label-md text-dark-primary tracking-wider uppercase" data-design-text-token="label-md">PINK PULSE CLUB</span>
+        <h1 class="font-title text-headline-md text-dark-on-surface" data-design-text-token="headline-md">飲食與熱量紀錄</h1>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-dark-surface-variant text-dark-primary">
+          <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">7 天連續</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+      <!-- Calorie & Macros Summary Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">今日還可攝取</span>
+            <p class="font-mono text-display-lg-mobile text-dark-primary tabular-nums" data-design-text-token="display-lg-mobile">480 <span class="font-body text-title-md text-dark-on-surface-variant">kcal</span></p>
+          </div>
+          <div class="text-right flex flex-col">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">已攝取 / 目標</span>
+            <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">1,120 / 1,600</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-1">
+          <div class="bg-dark-surface-container-high rounded-lg p-2.5 flex flex-col gap-1">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">蛋白質</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">82 / 100g</span>
+            <div class="w-full h-1.5 rounded-full bg-dark-surface-container overflow-hidden">
+              <div class="h-full w-4/5 rounded-full bg-dark-primary"></div>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-high rounded-lg p-2.5 flex flex-col gap-1">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">碳水</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">125 / 160g</span>
+            <div class="w-full h-1.5 rounded-full bg-dark-surface-container overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-accent"></div>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-high rounded-lg p-2.5 flex flex-col gap-1">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">脂肪</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">38 / 50g</span>
+            <div class="w-full h-1.5 rounded-full bg-dark-surface-container overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-dark-tertiary"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Coach Diet Recommendation Card -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-variant rounded-xl p-gutter-md flex items-center gap-3.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4LyAVcXkAFzcaJp1COwhI17Y8AZ2vofbK381S1lHVtF2L8sq8jJJ60eakTo-fLJYq7DCaY3VOk3QHcySfbwWYkK6uijQk08MRhqeXNT3cfn9Xd1EXS0t4WdoXkT1w63deovbA6xv_CxLypZ8IkZ-TNzeD0ieMQ2LXJgUDu5u5CJ-hi_0ewrvrteP7bRHauqkVDj0a054kzS9tPpa1o0DBskbct5XDT0zD6bO2gXwErwHi" alt="美式高蛋白舒肥雞胸酪梨碗" class="w-20 h-20 rounded-lg object-cover shrink-0" data-stitch-original-src="832e86938d101408===../../images/meal_bowl.jpg">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">教練晚餐推薦</span>
+          <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">舒肥雞胸酪梨藜麥碗</h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">約 440 kcal，再補 18g 蛋白質就完美達標！</p>
+        </div>
+      </article>
+
+      <!-- Meal Log Cards -->
+      <section class="flex flex-col gap-3" aria-label="今日餐別紀錄">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">今日飲食紀錄</h2>
+          <a href="../quick-log/QuickLog.html#diet" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container hover:text-dark-on-primary-container transition-colors">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">add</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">紀錄飲食</span>
+          </a>
+        </div>
+
+        <div class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">wb_sunny</span>
+            </span>
+            <div class="flex flex-col">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">早餐 · 希臘優格莓果燕麥</h3>
+              <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">蛋白質 24g · 碳水 42g</span>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">380</span>
+        </div>
+
+        <div class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">lunch_dining</span>
+            </span>
+            <div class="flex flex-col">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">午餐 · 香煎鮭魚花椰菜飯</h3>
+              <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">蛋白質 38g · 碳水 55g</span>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">560</span>
+        </div>
+
+        <div class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-tertiary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">local_cafe</span>
+            </span>
+            <div class="flex flex-col">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">點心 · 無糖豆漿蛋白飲</h3>
+              <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">蛋白質 20g · 碳水 8g</span>
+            </div>
+          </div>
+          <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">180</span>
+        </div>
+      </section>
+
+      <!-- Quick Water Intake Card -->
+      <article class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">water_drop</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">今日飲水進度</span>
+            <span id="water-text" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1,650 / 2,000 ml</span>
+          </div>
+        </div>
+        <button id="add-water-btn" type="button" class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-dark-surface-variant text-dark-primary hover:bg-dark-primary hover:text-dark-on-primary active:scale-95 transition-transform duration-state-change">
+          <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">+250 ml</span>
+        </button>
+      </article>
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-dark-surface-container-low border-t border-dark-outline-variant/40 px-2 py-2">
+      <div class="grid grid-cols-5 gap-1">
+        <a href="../today-overview/TodayOverview.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">今日</span>
+        </a>
+        <a href="../workouts/Workouts.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fitness_center</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">運動</span>
+        </a>
+        <a href="../body-goals/BodyGoals.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">monitoring</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">身體</span>
+        </a>
+        <a href="../diet-tracker/DietTracker.html" aria-current="page" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">飲食</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">設定</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    let waterMl = 1650;
+    const waterBtn = document.getElementById('add-water-btn');
+    const waterText = document.getElementById('water-text');
+    if (waterBtn && waterText) {
+      waterBtn.addEventListener('click', () => {
+        waterMl += 250;
+        waterText.textContent = `${waterMl.toLocaleString()} / 2,000 ml`;
+      });
+    }
+  </script>
+
+
+</body></html>

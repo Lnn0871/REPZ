@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="zh-Hant" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今日總覽與推薦 — PinkPulse Fitness</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="06e79d39e8b59249===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF7043',
+        'pink-tint': '#FFD9DF',
+        'pink-soft': '#FFECEE',
+        'success': '#006D31',
+        'light-primary': '#9B0044',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2185B',
+        'light-on-primary-container': '#FFD9DF',
+        'light-secondary': '#AC3509',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6F42',
+        'light-on-secondary-container': '#631800',
+        'light-tertiary': '#005A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007535',
+        'light-on-tertiary-container': '#97F8A9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FCF8F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F4',
+        'light-surface-container': '#F1EDEE',
+        'light-surface-container-high': '#EBE7E8',
+        'light-surface-variant': '#FED9DF',
+        'light-on-surface': '#1C1B1C',
+        'light-on-surface-variant': '#594045',
+        'light-outline': '#8D6F75',
+        'light-outline-variant': '#E1BEC4',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#66002B',
+        'dark-primary-container': '#C2185B',
+        'dark-on-primary-container': '#FFD9DF',
+        'dark-secondary': '#FFB59F',
+        'dark-on-secondary': '#5E1600',
+        'dark-secondary-container': '#9E2B00',
+        'dark-on-secondary-container': '#FFB9A5',
+        'dark-tertiary': '#7BDB8E',
+        'dark-on-tertiary': '#003916',
+        'dark-tertiary-container': '#007535',
+        'dark-on-tertiary-container': '#97F8A9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#141314',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-variant': '#594045',
+        'dark-on-surface': '#E5E1E2',
+        'dark-on-surface-variant': '#E1BEC4',
+        'dark-outline': '#A8898E',
+        'dark-outline-variant': '#594045',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'progress-fill': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '50ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-dark-surface flex flex-col pb-24">
+    <!-- Shared App Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between gap-3">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-headline text-label-md text-dark-primary tracking-wider uppercase" data-design-text-token="label-md">PINK PULSE CLUB</span>
+        <h1 class="font-title text-headline-md text-dark-on-surface" data-design-text-token="headline-md">嗨，賴nn！</h1>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-dark-surface-variant text-dark-primary">
+          <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">7 天連續</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+      <!-- Hero Coach Recommendation Card -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-variant rounded-xl overflow-hidden shadow-sm flex flex-col">
+        <div class="relative h-40 w-full overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAO3YVkpTiLryHSujLS524Gw2q952BjVS3KVZRfkagRrDVvsN264mknE2Fx5BarRKLC9Uvm2ncpQP6HDYlBJAOrxE4YXM84m1HHzWf2VLizgE1eZYbT-qEca6ly7OkS8Z-IqGYpAbV3MGFjTUpNIYj8M6qIdmn0MtEbaUjhzSYq-ePhRV4u1NI-OXVEWo5luE0hf73NUmXsnKoPTGWoA0oj58A2lkGgpOlzDj7QLhKoF9fS2CeBYQ" alt="美式皮拉提斯核心雕塑訓練" class="w-full h-full object-cover" data-stitch-original-src="a60070dc213627d1===../../images/hero_pilates.jpg">
+          <div class="absolute top-3 left-3 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-dark-primary-container text-dark-on-primary-container">
+            <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">今日教練推薦</span>
+          </div>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-1">
+            <h2 class="font-title text-title-lg text-dark-on-surface text-balance" data-design-text-token="title-lg">20 分鐘美式皮拉提斯核心雕塑</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+              昨天剛完成下肢重訓，今天建議以低衝擊核心收緊與伸展為主，幫助恢復並維持燃脂節奏。
+            </p>
+          </header>
+          <footer class="flex items-center justify-between gap-3 pt-2">
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">20 MIN · 180 KCAL</span>
+            <a href="../workouts/Workouts.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-dark-primary text-dark-on-primary shadow-sm hover:bg-dark-primary-container hover:text-dark-on-primary-container active:scale-95 transition-transform duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">開始推薦</span>
+            </a>
+          </footer>
+        </div>
+      </article>
+
+      <!-- 2-Column Body & Calorie Summary Cards -->
+      <section class="grid grid-cols-2 gap-3 items-stretch" aria-label="今日身體與飲食摘要">
+        <!-- Body Data Card -->
+        <a href="../body-goals/BodyGoals.html" data-component-id="card-metric" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">目前體重</span>
+            <span class="font-label text-label-sm text-dark-tertiary bg-dark-surface-container-high px-2 py-0.5 rounded-full tabular-nums" data-design-text-token="label-sm">-0.4 kg</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <p class="font-mono text-mono-lg text-dark-on-surface tabular-nums" data-design-text-token="mono-lg">55.8 <span class="font-body text-body-md text-dark-on-surface-variant">kg</span></p>
+            <p class="font-body text-label-md text-dark-on-surface-variant tabular-nums" data-design-text-token="label-md">體脂 22.4% · 目標 53.0</p>
+          </div>
+        </a>
+
+        <!-- Calorie Summary Card -->
+        <a href="../diet-tracker/DietTracker.html" data-component-id="card-metric" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low rounded-xl p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">今日剩餘熱量</span>
+            <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">restaurant</span>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <p class="font-mono text-mono-lg text-dark-on-surface tabular-nums" data-design-text-token="mono-lg">480 <span class="font-body text-body-md text-dark-on-surface-variant">kcal</span></p>
+            <div class="w-full h-2 rounded-full bg-dark-surface-container-high overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-dark-primary"></div>
+            </div>
+            <p class="font-body text-label-md text-dark-on-surface-variant tabular-nums" data-design-text-token="label-md">已攝取 1,120 / 1,600</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- Weekly Goal Progress Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low rounded-xl p-gutter-lg shadow-sm flex flex-col gap-3">
+        <header class="flex items-center justify-between gap-2">
+          <div class="flex flex-col">
+            <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">本週紀錄目標</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">每週 4 次訓練 · 每日飲水 2,000 ml</p>
+          </div>
+          <a href="../body-goals/BodyGoals.html" class="font-label text-label-md text-dark-primary hover:underline" data-design-text-token="label-md">查看全部</a>
+        </header>
+
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <div class="bg-dark-surface-container-high rounded-lg p-3 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">運動打卡</span>
+              <span class="font-mono text-mono-sm text-dark-primary tabular-nums" data-design-text-token="mono-sm">3 / 4</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-dark-surface-container overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-dark-primary"></div>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-high rounded-lg p-3 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">今日飲水</span>
+              <span class="font-mono text-mono-sm text-dark-primary tabular-nums" data-design-text-token="mono-sm">1,650 ml</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-dark-surface-container overflow-hidden">
+              <div class="h-full w-4/5 rounded-full bg-accent"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 Training Focus Quick Access -->
+      <section class="flex flex-col gap-2.5" aria-label="推薦訓練方向">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">依目標挑選今日運動</h2>
+          <a href="../workouts/Workouts.html" class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">全部項目</a>
+        </div>
+        <div class="grid grid-cols-2 gap-3 items-stretch">
+          <a href="../workouts/Workouts.html" class="bg-dark-surface-container-low rounded-xl p-3.5 shadow-sm flex items-center gap-3 hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">self_improvement</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-label-lg text-dark-on-surface" data-design-text-token="label-lg">曲線雕塑</span>
+              <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">核心 · 蜜桃臀</span>
+            </div>
+          </a>
+
+          <a href="../workouts/Workouts.html" class="bg-dark-surface-container-low rounded-xl p-3.5 shadow-sm flex items-center gap-3 hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">fitness_center</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-label-lg text-dark-on-surface" data-design-text-token="label-lg">重訓肌力</span>
+              <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">啞鈴 · 壺鈴</span>
+            </div>
+          </a>
+
+          <a href="../workouts/Workouts.html" class="bg-dark-surface-container-low rounded-xl p-3.5 shadow-sm flex items-center gap-3 hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-label-lg text-dark-on-surface" data-design-text-token="label-lg">有氧燃脂</span>
+              <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">HIIT · 拳擊有氧</span>
+            </div>
+          </a>
+
+          <a href="../workouts/Workouts.html" class="bg-dark-surface-container-low rounded-xl p-3.5 shadow-sm flex items-center gap-3 hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-lg bg-dark-surface-variant text-dark-tertiary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">spa</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-label-lg text-dark-on-surface" data-design-text-token="label-lg">均衡健康</span>
+              <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">伸展 · 活動度</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-dark-surface-container-low border-t border-dark-outline-variant/40 px-2 py-2">
+      <div class="grid grid-cols-5 gap-1">
+        <a href="../today-overview/TodayOverview.html" aria-current="page" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">今日</span>
+        </a>
+        <a href="../workouts/Workouts.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fitness_center</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">運動</span>
+        </a>
+        <a href="../body-goals/BodyGoals.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">monitoring</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">身體</span>
+        </a>
+        <a href="../diet-tracker/DietTracker.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">restaurant</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">飲食</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex flex-col items-center justify-center py-1 rounded-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">設定</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>
