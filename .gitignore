@@ -1,8 +1,75 @@
+# 依賴套件 (Dependencies)
 node_modules/
-build/
+.pnp
+.pnp.*
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# 建置輸出與快取 (Build outputs & caches)
 dist/
+dist-ssr/
+build/
+out/
+.vite/
+.cache/
+.turbo/
+.eslintcache
+*.tsbuildinfo
+
+# 測試與覆蓋率 (Testing & coverage)
 coverage/
-.DS_Store
-*.log
-.env*
+.nyc_output/
+
+# 環境變數與隱私機密檔 (Environment variables & secrets)
+.env
+.env.*
 !.env.example
+*.local
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+*.keystore
+secrets/
+*.secret
+
+# 日誌與暫存檔 (Logs & temporary files)
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 作業系統產生的檔案 (OS files)
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 編輯器與 IDE 設定 (Editor & IDE directories)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sublime-workspace

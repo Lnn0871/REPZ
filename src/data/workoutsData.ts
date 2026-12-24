@@ -1,8 +1,11 @@
 import { WorkoutProgram } from '../types';
+import heroPilatesImage from '../assets/images/hero_pilates_1796808708990.jpg';
+import workoutStrengthImage from '../assets/images/workout_strength_1796808710218.jpg';
+import mealBowlImage from '../assets/images/meal_bowl_1796808709350.jpg';
 
-export const HERO_PILATES_IMAGE = '/src/assets/images/hero_pilates_1796808708990.jpg';
-export const WORKOUT_STRENGTH_IMAGE = '/src/assets/images/workout_strength_1796808710218.jpg';
-export const MEAL_BOWL_IMAGE = '/src/assets/images/meal_bowl_1796808709350.jpg';
+export const HERO_PILATES_IMAGE = heroPilatesImage;
+export const WORKOUT_STRENGTH_IMAGE = workoutStrengthImage;
+export const MEAL_BOWL_IMAGE = mealBowlImage;
 
 export const WORKOUT_PROGRAMS: WorkoutProgram[] = [
   {
